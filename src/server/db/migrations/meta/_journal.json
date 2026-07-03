@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1776562929371,
+      "tag": "0000_robust_spyke",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1776821754159,
+      "tag": "0001_aberrant_ma_gnuci",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1776905126863,
+      "tag": "0002_thankful_joshua_kane",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1777416962942,
+      "tag": "0004_quiet_stepford_cuckoos",
+      "breakpoints": true
+    }
+  ]
+}
